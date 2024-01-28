@@ -1,0 +1,20 @@
+[FPV Combat](https://fpv-combat.com/) is a platform developed to be installed on any RC vehicle equipped with an FPV system that lets the user add fighting functionality to their models based on IR technology similar to laser tag.
+
+A dedicated OSD (On Screen Display) makes the system unique in the world, it shows all the needed information such as ammo, lifes, battery voltages, sight and much more!
+
+The system can interact with the control of the vehicle simulating damages and adding an extremely real and adrenaline experience like never felt before in traditional FPV activities!
+
+It supports the digital protocol for controlling addressable strip led (WS2812) up to 255 leds for simple to connect and good looking visual feedback.
+
+Keep reading and discover more!
+
+- [Flash Firmware](FlashFirmware)
+- [Hardware Overview](Hardware)
+- [Configuration](Configuration)
+- [Digital Fonts](Fonts)
+- [Game Modes](GameModes)
+- [Radio Setup](RadioSetup)
+- [LED Strip](LEDStrip)
+- [Builds](Builds)
+- [FAQ](FAQ)
+
