@@ -14,8 +14,10 @@ Keep reading and discover more!
 - [Digital Fonts](Fonts)
 - [Game Modes](GameModes)
 - [Radio Setup](RadioSetup)
+- [HC-12 433MHz Network Module](HC12)
 - [LED Strip](LEDStrip)
 - [Community](Community)
 - [Builds](Builds)
+- [Related Projects](RelatedProjects)
 - [FAQ](FAQ)
 
