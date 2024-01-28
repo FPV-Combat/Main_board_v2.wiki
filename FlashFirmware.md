@@ -1,0 +1,1 @@
+Here will be instructions how to flash firmware and probably even steps to restore the boot loader, if it ever happen to be damaged.
