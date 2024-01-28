@@ -15,6 +15,7 @@ Keep reading and discover more!
 - [Game Modes](GameModes)
 - [Radio Setup](RadioSetup)
 - [LED Strip](LEDStrip)
+- [Community](Community)
 - [Builds](Builds)
 - [FAQ](FAQ)
 
