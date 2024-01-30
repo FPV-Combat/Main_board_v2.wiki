@@ -1,1 +1,62 @@
-Here will be instructions how to flash firmware and probably even steps to restore the boot loader, if it ever happen to be damaged.
+Instructions how to flash firmware and even steps to restore the boot loader, if it ever happen to be damaged.  
+
+All instructions are for the latest `HW 2.6` and `Windows PowerShell` by default. Linux/Mac commands differ slightly.  
+
+Note: Replace `COM1` in commands below with actual COM port your board (or boot loader flasher) is connected to.  
+Note: You'll need [avrdude](https://github.com/avrdudes/avrdude/releases) executable, for all tasks below.
+
+_Later we add instructions how to flash firmware with GUI tools, the commands here are to fall back to when everything else fails._
+
+## Flash firmware
+### Flash 2.6.0 firmware on HW 2.6 board
+
+```
+.\avrdude.exe -v -patmega328pb -carduino -P COM1  -b115200  -D -Uflash:w:.\FPVCombat-HW26-2.6.0.hex:i
+```
+
+### Flash 2.6.0 firmware on HW 2.5 board
+
+```
+.\avrdude.exe -v -patmega328p -carduino -P COM1  -b115200  -D -Uflash:w:.\FPVCombat-HW25-2.6.0.hex:i
+```
+
+## Unbrick board (Restore boot loader)
+
+Board is said to be "bricked" when it does not work and can't be flashed with combat firmware either with help of GUI tools or following steps above. A tiny helper program (boot loader) may become corrupted on the flash memory of the combat board in very rare cases.
+
+_Not much can be done however if there are signs of physical or electrical damage (missing components, burn marks) on your board._
+
+You can try and restore "bricked" board following steps below.  
+
+### Prepare for restore
+
+- You'll need Arduino UNO or Nano board for this task.  
+- Install Arduino IDE and flash "Arduino ISP" example to your Arduino board.
+- Solder wires to the back side of the combat board, to the little pads marked `SCK`, `MISO`, `MOSI` and `RST`.
+- Connect those wires to Arduino pins `13`, `12`, `11` and `10` respectively.
+- Fit a little capacitor between pins `10` and `GND` of Arduino board.
+- Finally, connect Arduino's `5v` and `GND` to combat board's `HC-12 5v` and `HC-12 G` respectively.
+- Execute commands listed below.
+
+### Restore HW 2.6 board
+```
+.\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -e -Ulock:w:0xFF:m -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m
+.\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -Uflash:w:./binaries/boot/optiboot_m328pb.hex:i -Ulock:w:0xCF:m
+```
+
+### Restore HW 2.5 board
+```
+.\avrdude.exe -v -patmega328p -cstk500v1 -P COM1 -b19200 -e -Ulock:w:0xFF:m -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m
+.\avrdude.exe -v -patmega328p -cstk500v1 -P COM1 -b19200 -Uflash:w:./binaries/boot/optiboot_m328p.hex:i -Ulock:w:0xCF:m
+```
+
+## Bonus, read flash and fuses, may be requested by the dev team for debugging tricky cases
+
+Read out flash and EEPROM
+```
+.\avrdude.exe -patmega328pb -cstk500v1 -P COM1 -b19200 -D -V -Uflash:r:.\FPVC_flash.hex:i -Ueeprom:r:.\FPVC_eeprom.eep:i
+```
+Read out fuses
+```
+.\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -D -U lock:r:-:h -U efuse:r:-:h -U hfuse:r:-:h -U lfuse:r:-:h
+```
