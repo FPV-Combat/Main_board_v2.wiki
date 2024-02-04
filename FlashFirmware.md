@@ -7,7 +7,7 @@ Note: You'll need [avrdude](https://github.com/avrdudes/avrdude/releases) execut
 
 _Later we add instructions how to flash firmware with GUI tools, the commands here are to fall back to when everything else fails._
 
-Please check your local conditions regarding Comport number and path to your hex file - here in the example we used Com1 and placed the hex file in the same directory as avrdude
+Please check your local conditions regarding Comport number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used Com1 and placed the hex file in the same directory as avrdude
 
 ## Flash firmware
 ### Flash 2.6.0 firmware on HW 2.6 board
