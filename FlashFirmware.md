@@ -22,6 +22,12 @@ Please check your local conditions regarding Comport number and path to your hex
 .\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat-HW25-2.6.0.hex:i
 ```
 
+### Flash Firmware to FPV-COMBAT TestStation (2.5 Hardware)
+
+```
+.\avrdude.exe -v -patmega328p -carduino -P COM3 -b115200 -D -Uflash:w:.\fpvc-test-station-1.1.1.hex:i
+```
+
 ## Unbrick board (Restore boot loader)
 
 Board is said to be "bricked" when it does not work and can't be flashed with combat firmware either with help of GUI tools or following steps above. A tiny helper program (boot loader) may become corrupted on the flash memory of the combat board in very rare cases.
