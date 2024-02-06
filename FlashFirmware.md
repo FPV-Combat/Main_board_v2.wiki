@@ -13,20 +13,26 @@ Please check your local conditions regarding `COM` port number and path to your 
 ### Flash 2.6.0 firmware on HW 2.6 board
 
 ```
-.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat-HW26-2.6.0.hex:i
+.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW26_2.6.0.hex:i
 ```
 
 ### Flash 2.6.0 firmware on HW 2.5 board
 
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat-HW25-2.6.0.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_2.6.0.hex:i
 ```
 
-### Flash Firmware to FPV-COMBAT TestStation (2.5 Hardware)
+### Flash "Fix" firmware on HW 2.5 board
+```
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_2.6.0_Fix.hex:i
+```
+
+### Flash Firmware to FPV Combat TestStation (2.5 Hardware)
 
 ```
 .\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\fpvc-test-station-1.1.1.hex:i
 ```
+
 
 ## Unbrick board (Restore boot loader)
 
