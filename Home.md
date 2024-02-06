@@ -1,3 +1,8 @@
+
+![New logo - black](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/9f18d5cb-0a5c-4cdd-8387-dfdbca2a926e)
+
+
+
 [FPV Combat](https://fpv-combat.com/) is a platform developed to be installed on any RC vehicle equipped with an FPV system that lets the user add fighting functionality to their models based on IR technology similar to laser tag.
 
 A dedicated OSD (On Screen Display) makes the system unique in the world, it shows all the needed information such as ammo, lifes, battery voltages, sight and much more!
