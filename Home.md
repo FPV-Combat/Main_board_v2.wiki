@@ -8,6 +8,7 @@ It supports the digital protocol for controlling addressable strip led (WS2812) 
 
 Keep reading and discover more!
 
+- [Wiring diagrams](Wiring-diagrams)
 - [Flash Firmware](FlashFirmware)
 - [Hardware Overview](Hardware)
 - [Configuration](Configuration)
