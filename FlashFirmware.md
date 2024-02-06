@@ -7,7 +7,7 @@ Note: You'll need [avrdude](https://github.com/avrdudes/avrdude/releases) execut
 
 _Later we add instructions how to flash firmware with GUI tools, the commands here are to fall back to when everything else fails._
 
-Please check your local conditions regarding Comport number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used Com1 and placed the hex file in the same directory as avrdude
+Please check your local conditions regarding `COM` port number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used `COM1` and the hex file placed in the same directory as `avrdude.exe`
 
 ## Flash firmware
 ### Flash 2.6.0 firmware on HW 2.6 board
@@ -25,7 +25,7 @@ Please check your local conditions regarding Comport number and path to your hex
 ### Flash Firmware to FPV-COMBAT TestStation (2.5 Hardware)
 
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM3 -b115200 -D -Uflash:w:.\fpvc-test-station-1.1.1.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\fpvc-test-station-1.1.1.hex:i
 ```
 
 ## Unbrick board (Restore boot loader)
@@ -42,7 +42,7 @@ You can try and restore "bricked" board following steps below.
 - Install Arduino IDE and flash "Arduino ISP" example to your Arduino board.
 - Solder wires to the back side of the combat board, to the little pads marked `SCK`, `MISO`, `MOSI` and `RST`.
 - Connect those wires to Arduino pins `13`, `12`, `11` and `10` respectively.
-- Fit a little capacitor between pins `10` and `GND` of Arduino board.
+- Fit a little capacitor between pins `RST` and `GND` of the Arduino board.
 - Finally, connect Arduino's `5v` and `GND` to combat board's `HC-12 5v` and `HC-12 G` respectively.
 - Execute commands listed below.
 
