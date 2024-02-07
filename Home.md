@@ -17,7 +17,7 @@ Keep reading and discover more!
 - [Flash Firmware](FlashFirmware)
 - [Hardware Overview](Hardware)
 - [Configuration](Configuration)
-- [Digital Fonts](Fonts)
+- [Digital Fonts](OSD and Fonts)
 - [Game Modes](GameModes)
 - [Radio Setup](RadioSetup)
 - [HC-12 433MHz Network Module](HC12)
