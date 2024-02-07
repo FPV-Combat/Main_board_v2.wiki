@@ -1,0 +1,42 @@
+To make most of FPV Combat system, it is recommended to use combat OSD (Pins: MSP for digital and OSD for analog).  
+With OSD you can see your lives, ammo, score, easily configure different settings via menu.
+
+_Note: another way to configure FPV Combat board settings is via Gadget._
+
+## Analog OSD
+
+Font (character map) in analog case is flashed to onboard OSD chip and can't be changed.
+
+## Digital OSD
+
+In digital case, OSD is implemented via MSP DisplayPort extension.  
+As of now, FPV Combat system supports: WTFOS, Walksnail and HDZero.  
+Support for DJI Goggles 2 and Integra may come later.
+
+You need FPV Combat board V2.6 (HW2.6) for Digital OSD to work (only this board has dedicated MSP pins).
+
+Basic Digital OSD works out-of-the-box. We are limited to letters and numbers in this case, no nice icons are displayed.  
+Nicer OSD with colourful icons, shooting traces, etc can be enabled in INTERFACE submenu.
+
+Fonts are handled differently on different digital FPV video systems.
+- WTFOS (rooted DJI V1/V2 goggles) uses set of .bin files;
+- Walksnail uses "tall" `36x27648` .png files;
+- HDZero uses `576x1728` .bmp files.
+
+We created [digital-fonts-tools](https://github.com/ysoldak/digital-font-tools) to help with digital fonts handling and conversion. The tools can be used to inject FPV Combat icons into any digital font, please see [FPVCombat example](https://github.com/ysoldak/digital-font-tools/tree/master/examples/FPVCombat) in linked repository.
+
+We opted to have two sets of combat icons: Short and Full.  
+Consequently, two versions of fonts can be generated.  
+
+FPV Combat firmware expects our icons are situated in the end of the font address space, to minimise impact on existing characters.
+Short version of the combat font overwrites last three rows of original font. Full version occupies more space.
+
+Download example fonts for your system from the link above and choose which one to use in your goggles (Walksnail, HDZero) or by placing respective files in the root of SD card in WTFOS case.
+
+Note: For Walksnail, custom fonts must be placed in "userfont" directory on SD card!
+
+In FPV Combat OSD menu you can then choose which icons combat firmware shall try to use: Short of Full.
+
+Short version of FPV Combat font does not overwrite any characters, even in INAV case! So you can use the same combat font with non-combat models what use BetaFlight, INAV, etc OSD w/o need to switch font in your goggles! Full font does overwrites some minor INAV characters.
+
+Since digital fonts are basically images, feel free to edit our example font for your taste. Make nicer icons, bundle them in your font version and share with the community!
