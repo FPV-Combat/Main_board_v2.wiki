@@ -1,6 +1,5 @@
 
-![FPV_COMBAT_LOGO](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/05795d3a-e328-48f2-a19c-4556361214ba)
-
+![FPV_COMBAT_LOGO](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/bf4ab549-3f12-4f67-9764-92e52a3c3029)
 
 
 
