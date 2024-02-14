@@ -4,7 +4,7 @@ In this section you'll find a collection of the wiring diagrams for all the diff
 Keep in mind that shown are the most complete setup, not all connections are required if you don't care to use some of its features.
 Simple "plug & play" diagrams are available for super fast setup without even wiring OSD!
 
-- [Standard V2.6](Wiring diagrams for V2.6)
+- [Standard V2.6](Wiring-diagrams-for-V2.6)
 
 
 
