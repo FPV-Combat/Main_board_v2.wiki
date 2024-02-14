@@ -1,3 +1,4 @@
+![New logo - black](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/cea5628b-de00-4469-af91-385ba9526e21)
 Instructions how to flash firmware and even steps to restore the boot loader, if it ever happen to be damaged.  
 
 All instructions are for the latest `HW 2.6` and `Windows PowerShell` by default. Linux/Mac commands differ slightly.  
