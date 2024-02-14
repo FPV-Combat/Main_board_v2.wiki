@@ -9,3 +9,6 @@
 
 ### **Wiring diagram using power from BEC:**
 ![FPVC - Micro using BEC](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/ac0fc86f-fce5-4169-947f-597b26717b44)
+
+### **HOW TO CONNECT MULTIPLE SENSORS:**
+![Sensor - series](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/9c74569d-3cd8-41dc-8fcb-63975c5cd72e)
