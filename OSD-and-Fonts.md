@@ -1,3 +1,5 @@
+
+![New logo - black](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/edf5e81d-4de6-4832-937c-832e3ff7f7fc)
 To make most of FPV Combat system, it is recommended to use combat OSD (Pins: MSP for digital and OSD for analog).  
 With OSD you can see your lives, ammo, score, easily configure different settings via menu.
 
