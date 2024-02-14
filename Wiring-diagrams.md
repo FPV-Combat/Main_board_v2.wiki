@@ -2,7 +2,9 @@
 
 In this section you'll find a collection of the wiring diagrams for all the different versions of the FPVC.
 Keep in mind that shown are the most complete setup, not all connections are required if you don't care to use some of its features.
-Soon will be available also the "super simple wirings".
+Simple "plug & play" diagrams are available for super fast setup without even wiring OSD!
+
+- [Standard V2.6](Wiring diagrams for V2.6)
 
 
 
