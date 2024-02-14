@@ -9,3 +9,4 @@ Select the hardware desired hardware version from the list below:
 - [FPV Combat-Standard V2.4/2.5](Wiring-diagrams-for-V2.5)
 - [FPV Combat-Micro](Wiring-diagrams-for-Micro)
 - [Special EFX. accessory board](Special-EFX-accessory-board)
+- [High PWR driver (mainly for FPVC-micro upgrade) ](High-PWR-Driver)
