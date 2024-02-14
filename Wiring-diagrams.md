@@ -8,6 +8,7 @@ Select the hardware desired hardware version from the list below:
 - [Standard V2.6](Wiring-diagrams-for-V2.6)
 - [Standard V2.4/2.5](Wiring-diagrams-for-V2.5)
 - [Micro](Wiring-diagrams-for-Micro)
+- [Special EFX. accessory board](Special-EFX-accessory_board)
 
 
 
