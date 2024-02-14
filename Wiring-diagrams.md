@@ -5,7 +5,7 @@ Keep in mind that shown are the most complete setup, not all connections are req
 Simple "plug & play" diagrams are available for super fast setup without even wiring OSD!
 
 Select the hardware desired hardware version from the list below:
-- [Standard V2.6](Wiring-diagrams-for-V2.6)
-- [Standard V2.4/2.5](Wiring-diagrams-for-V2.5)
-- [Micro](Wiring-diagrams-for-Micro)
+- [FPV Combat-Standard V2.6](Wiring-diagrams-for-V2.6)
+- [FPV Combat-Standard V2.4/2.5](Wiring-diagrams-for-V2.5)
+- [FPV Combat-Micro](Wiring-diagrams-for-Micro)
 - [Special EFX. accessory board](Special-EFX-accessory-board)
