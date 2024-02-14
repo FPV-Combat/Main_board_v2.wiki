@@ -1,4 +1,5 @@
-![New logo - black](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/6f326d6a-cb0c-49bd-808b-d6ad2184fa04)
+![FPV_COMBAT_LOGO2](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/d9dcc3c2-fad7-48f2-82c9-6d049635793f)
+
 
 In this section you'll find a collection of the wiring diagrams for all the different versions of the FPVC.
 Keep in mind that shown are the most complete setup, not all connections are required if you don't care to use some of its features.
