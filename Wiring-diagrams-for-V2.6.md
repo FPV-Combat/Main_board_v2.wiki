@@ -5,5 +5,5 @@
 ![FPVC_V2 6_Basic_setup](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/d4ad8415-5a96-4a7a-b588-2733444b3385)
 ![FPVC_V2 6_Digital_full](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/f8dd3a1c-699c-4a28-8372-f7d5e37d021e)
 ![FPVC_V2 6_Analog_full](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/e6adc24b-ce39-434e-aa06-416386876cd6)
-### **CONNECTING MULTIPLE SENSORS:**
+### **HOW TO CONNECT MULTIPLE SENSORS:**
 ![Sensor - series](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/d1aa8fd6-6f0b-4ffe-ba6c-87cb80e87b82)
