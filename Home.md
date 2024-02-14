@@ -1,6 +1,5 @@
 
-![FPV_COMBAT_LOGO](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/bf4ab549-3f12-4f67-9764-92e52a3c3029)
-
+![FPV_COMBAT_LOGO2](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/bf375ea7-ae66-45b1-a80c-725e15645d41)
 
 
 [FPV Combat](https://fpv-combat.com/) is a platform developed to be installed on any RC vehicle equipped with an FPV system that lets the user add fighting functionality to their models based on IR technology similar to laser tag.
