@@ -10,6 +10,16 @@ _Later we add instructions how to flash firmware with GUI tools, the commands he
 
 Please check your local conditions regarding `COM` port number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used `COM1` and the hex file placed in the same directory as `avrdude.exe`
 
+## Wiring connection V2.4, V2.5 and MICRO
+![Standard V2 4 - FW udate procedure](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/c1a35ccd-15c6-4f26-942e-28a2c4930c17)
+
+
+## Wiring connection for V2.6
+1. Unplug the "GUNs"
+2. Install [drivers](https://www.wch-ic.com/downloads/CH341SER_ZIP.html) for serial adapter (first time only) 
+3. Connect the board using standard micro USB cable
+
+
 ## Flash firmware
 ### Flash 2.6.0 firmware on HW 2.6 board
 
