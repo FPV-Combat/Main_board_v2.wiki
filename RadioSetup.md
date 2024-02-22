@@ -16,15 +16,15 @@ The TRIG signal pulse width (1000-2000us) controls what function is activated of
 ### Pulse Ranges
 
 Table below gives overview of supported pulse widths and how they are interpreted by combat board firmware.  
-Configure your radio transmitter so send pulses as shown in "Radio Config" column.  
+Configure your radio transmitter so send pulses as shown in "Configuration" column.  
 PWM pulses can come with jitter or read with some error by firmware, so each function is triggered when pulse is detected in a range.
 
-| Command               | Radio Config | Tolerations | Comments                                                                |
-| ---                   | ---          | ---         | ---                                                                     |
-| LED brightness        | 1000-1500    | 950-1550    | 1000us LEDs brightest, 1500us LEDs off                                  |
-| HIDE sight and traces | 1600         | 1550-1650   | Use with head tracking, activate when pan is off-center                 |
-| MENU (up, back)       | 1700         | 1650-1750   | Long press to enter OSD menu, then short press for UP and long for BACK |
-| SHOOT (down, enter)   | 2000         | 1850-2050   | Long press to ARM. When in menu: short press DOWN, long press ENTER     |
+| Command               | Configuration | Range       | Comments                                                                |
+| ---                   | ---           | ---         | ---                                                                     |
+| LED brightness        | 1000-1500     | 950-1550    | 1000us LEDs brightest, 1500us LEDs off                                  |
+| HIDE sight and traces | 1600          | 1550-1650   | Use with head tracking, activate when pan is off-center                 |
+| MENU (up, back)       | 1700          | 1650-1750   | Long press to enter OSD menu, then short press for UP and long for BACK |
+| SHOOT (down, enter)   | 2000          | 1850-2050   | Long press to ARM. When in menu: short press DOWN, long press ENTER     |
 
 ### Basic Operation
 
