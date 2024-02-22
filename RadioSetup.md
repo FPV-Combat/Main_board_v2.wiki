@@ -76,7 +76,7 @@ Output: CH9 (GUN)
 
 Name: **HIDE**  
 Active condition: PAN AWAY (logic switch)  
-Source: ---
+Source: ---  
 Function: Replace  
 Offset: 20%  
 Weight Up: 0%  
@@ -85,7 +85,7 @@ Output: CH9 (GUN)
 
 Name: **MENU**  
 Active condition: SJ (down)  
-Source: ---
+Source: ---  
 Function: Replace  
 Offset: 40%  
 Weight Up: 0%  
