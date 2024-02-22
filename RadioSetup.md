@@ -1,8 +1,108 @@
-Instruction on how to setup radio and various tips and tricks.
+# Radio setup
 
+## Overview
 
-- Set Up Trigger
+FPV Combat system functions controlled by PWM signal read from TRIG pin on combat boards.  
+The PWM signal is expected to be 50Hz with pulse of 950us (-100%) to 2050us (+100%). 
 
-- Set Up Menue Buttons
+> Note: It is usually possible to configure higher refresh rates (up to 330Hz) for PWM signal in radio systems.  
+> These may or may not work, while standard 50Hz is tested and reliable.
 
-- Set Up Pan Channel to hide Crosshair when camera is panned
+Either connect TRIG pin directly to your receiver or wire it via a flight controller.  
+Assign a separate channel for this signal in your radio controlled by (preferably) a momentary switch.
+
+The TRIG signal pulse width (1000-2000us) controls what function is activated of the combat system.  
+
+### Pulse Ranges
+
+Table below gives overview of supported pulse widths and how they are interpreted by combat board firmware.  
+Configure your radio transmitter so send pulses as shown in "Radio Config" column.  
+PWM pulses can come with jitter or read with some error by firmware, so each function is triggered when pulse is detected in a range.
+
+| Command               | Radio Config | Tolerations | Comments                                                                |
+| ---                   | ---          | ---         | ---                                                                     |
+| LED brightness        | 1000-1500    | 950-1550    | 1000us LEDs brightest, 1500us LEDs off                                  |
+| HIDE sight and traces | 1600         | 1550-1650   | Use with head tracking, activate when pan is off-center                 |
+| MENU (up, back)       | 1700         | 1650-1750   | Long press to enter OSD menu, then short press for UP and long for BACK |
+| SHOOT (down, enter)   | 2000         | 1850-2050   | Long press to ARM. When in menu: short press DOWN, long press ENTER     |
+
+### Basic Operation
+
+To use **basic functionality** (arming and shooting) configure your radio transmitter to send SHOOT command.  
+Upon boot, the board is _unarmed_. To _arm_ you need to generate continuous SHOOT signal on TRIG channel for at least 2 seconds. Board beeps twice, armed and is combat ready now.  
+You then can activate guns (shoot) by generating SHOOT command. Short press is enough to shoot once, you can shoot continuously too by holding trigger. Mind the ammo though.  
+If no other commands configured, the boards stay armed until power cycled.
+
+### Control LEDs Brightness
+
+[Addressable LED strips](LEDStrip) can be connected to the combat boards to indicate life, ammo and combat events.  
+You can control LED brightness by sending LED command with pulse of desired width, see table above.  
+It is convenient to control LED brightness with a Pot or Slider on radio transmitter.
+
+### Hide Sight and Traces
+
+It may be confusing with head tracking setup to have sight/crosshairs and bullet traces shown on OSD when pilot looks aside.  
+That's why we implemented a command to temporarily hide such OSD elements.  
+Configure a logic function or a mixer in your radio transmitter to send HIDE command when pan is off-center.
+
+### Show and Navigate OSD Menu
+
+Combat system can be configured by different means: desktop companion, gadget and also via built-in OSD menu.
+To enter menu, please send MENU command continuously for at least 2 seconds. After two beeps the menu appears on the screen.  
+Navigate menu (UP, DOWN) by sending short MENU and SHOOT commands (usually, short presses of respective momentary switches).  
+To enter a submenu or start editing a menu item value, send long SHOOT command. To exit editing or go back in menu, send long MENU command.  
+Exit menu from the menu's main page by sending long MENU command.
+
+In battle, you can enter menu too. But the battle menu is limited and there you can only exit from the battle or reboot the board.
+
+## Examples of Individual Radio Transmitter Configurations
+
+### Yurii (FrSky X20S EthOS)
+
+#### Mixers  
+
+Name: **Gun**  
+Source: SI  
+Function: Add  
+Output: CH9 (GUN)  
+
+Name: **LED**  
+Source: Slider right  
+Function: Add  
+Offset: 50%  
+Weight Up: 50%  
+Weight Down: 50%  
+Output: CH9 (GUN)  
+
+Name: **HIDE**  
+Active condition: PAN AWAY (logic switch)  
+Source: ---
+Function: Replace  
+Offset: 20%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+Name: **MENU**  
+Active condition: SJ (down)  
+Source: ---
+Function: Replace  
+Offset: 40%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+#### Logic switches
+
+Name: **PAN AWAY**  
+Function: |A|>X  
+Source (A): CH13 (PAN)  
+Value (X): 10%  
+Active condition: SI (up)
+
+### Björn
+
+### Matteo
+
+### Tomas
+
