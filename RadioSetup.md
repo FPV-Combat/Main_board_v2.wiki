@@ -16,10 +16,10 @@ The TRIG signal pulse width (1000-2000us) controls what function is activated of
 ### Pulse Ranges
 
 Table below gives overview of supported pulse widths and how they are interpreted by combat board firmware.  
-Configure your radio transmitter so send pulses as shown in "Configuration" column.  
+Configure your radio transmitter so send pulses as shown in "Radio Config" column.  
 PWM pulses can come with jitter or read with some error by firmware, so each function is triggered when pulse is detected in a range.
 
-| Command               | Configuration | Range       | Comments                                                                |
+| Command               | Radio Config  | Allowed Range | Comments                                                                |
 | ---                   | ---           | ---         | ---                                                                     |
 | LED brightness        | 1000-1500     | 950-1550    | 1000us LEDs brightest, 1500us LEDs off                                  |
 | HIDE sight and traces | 1600          | 1550-1650   | Use with head tracking, activate when pan is off-center                 |
