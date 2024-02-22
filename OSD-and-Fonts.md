@@ -24,7 +24,7 @@ Nicer OSD with colourful icons, shooting traces, etc can be enabled in INTERFACE
 Fonts are handled differently on different digital FPV video systems.
 - WTFOS (rooted DJI V1/V2 goggles) uses set of .bin files;
 - Walksnail uses "tall" `36x27648` .png files;
-- HDZero uses `576x1728` .bmp files.
+- HDZero uses `576x1728` .bmp files for 1080px "FHD" camera resolution and `486x1350` for other camera "HD" resolutions.
 
 We created [digital-fonts-tools](https://github.com/ysoldak/digital-font-tools) to help with digital fonts handling and conversion. The tools can be used to inject FPV Combat icons into any digital font, please see [FPVCombat example](https://github.com/ysoldak/digital-font-tools/tree/master/examples/FPVCombat) in linked repository.
 
