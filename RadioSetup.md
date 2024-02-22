@@ -59,17 +59,13 @@ In battle, you can enter menu too. But the battle menu is limited and there you 
 
 ### Yurii (FrSky X20S EthOS)
 
-#### Mixers  
-
-Name: **Gun**  
-Source: SI  
-Function: Add  
-Output: CH9 (GUN)  
+#### Mixers
+_order is important, later mixer overrides earlier_
 
 Name: **LED**  
 Source: Slider right  
 Function: Add  
-Offset: 50%  
+Offset: -50%  
 Weight Up: 50%  
 Weight Down: 50%  
 Output: CH9 (GUN)  
@@ -92,13 +88,18 @@ Weight Up: 0%
 Weight Down: 0%  
 Output: CH9 (GUN)  
 
+Name: **Gun**  
+Active condition: SI (down)  
+Source: SI  
+Function: Replace  
+Output: CH9 (GUN)  
+
 #### Logic switches
 
 Name: **PAN AWAY**  
 Function: |A|>X  
 Source (A): CH13 (PAN)  
 Value (X): 10%  
-Active condition: SI (up)
 
 ### Björn
 
