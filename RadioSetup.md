@@ -28,7 +28,7 @@ PWM pulses can come with jitter or read with some error by firmware, so each fun
 
 ### Basic Operation
 
-To use **basic functionality** (arming and shooting) configure your radio transmitter to send SHOOT command.  
+For **basic functionality** (arming and shooting) configure your radio transmitter to send SHOOT command.  
 Upon boot, the board is _unarmed_. To _arm_ you need to generate continuous SHOOT signal on TRIG channel for at least 2 seconds. Board beeps twice, armed and is combat ready now.  
 You then can activate guns (shoot) by generating SHOOT command. Short press is enough to shoot once, you can shoot continuously too by holding trigger. Mind the ammo though.  
 If no other commands configured, the boards stay armed until power cycled.
