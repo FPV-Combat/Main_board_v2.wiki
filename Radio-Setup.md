@@ -56,3 +56,7 @@ Exit menu from the menu's main page by sending long MENU command.
 
 In battle, you can enter menu too. But the battle menu is limited and there you can only exit from the battle or reboot the board.
 
+## Step by step configuration using OpenTX (or equivalent)
+What follows is an explanation of one of the ways that you can configure your (OpenTX based) radio.
+As always many other solutions might produce same result, so this is not intended to be the only right way!
+
