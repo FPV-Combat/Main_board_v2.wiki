@@ -96,6 +96,7 @@ SCOPE: Disable beep and trimmer effect if one trimmer is used to navigate in the
 1) navigate to the tab "FLIGHT MODES"
 2) select the desired flight mode (FM0 if you don't use flight modes)
 3) change the desired trimmer switch (most likely the throttle) to setting "--" (DISABLED) leave other trimmers as default (":0" = ENABLED)
+
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/1b43cae5-2539-4b2d-9fcf-23c49e04e590)
 
 ### Brightness control of leds 
@@ -108,6 +109,7 @@ SCOPE: configure 1 knob/slider to control the brightness of addressable leds
 6) "Offset" set to -50%
 7) leave the rest as default (or compare with screenshot)
 8) verify that the trigger channel has new range -100/0
+
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/2629e9dd-e9cf-4cee-b47f-91e84789023b)
 
 ### Disable sight and traces 
@@ -119,6 +121,7 @@ SCOPE: configure switch to disable the sight and traces (mostly used with head-t
 5) select the channel that is used as trigger
 6) set value +20 (corresponding to 1600us)
 7) set the checkbox (to enable the function)
+
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/19b8afeb-5315-425d-abc5-04db23555bcb)
 
 ### Logic switch to disable sight 
@@ -132,5 +135,6 @@ The effect is that when using an head-tracker the sight and bullet's traces will
 6) (optional) repeat steps 2-5 and change the "first variable" to create an other switch that monitors the "tilt" of the head-tracker
 7) if you are monitoring more than one channel(pan and tilt), set the "AND Switch" to the previous logical switch
 8) set in the "SPECIAL FUNCTION" that disables the traces the last created logical switch as input
+
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/1aae67ae-45b6-4510-a1d7-e24d02320116)
 
