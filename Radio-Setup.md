@@ -126,9 +126,9 @@ SCOPE: configure one or more logic switch(es) that monitor one channel (e.g. the
 The effect is that when using an head-tracker the sight and bullet's traces will be visible only when the camera is centered (more realistic).
 1) navigate to tab "LOGICAL SWITCHES"
 2) create a new logical switch
-3) "comparison type..." set to "|a|>x"
-4) "first variable" select the channel that you want to monitor (e.g. the pan of an head tracker)
-5) "second variable..." set to 10% 
+3) "Function" set to "|a|>x"
+4) "V1" select the channel that you want to monitor (e.g. the pan of an head tracker)
+5) "V2" set to 10% 
 6) (optional) repeat steps 2-5 and change the "first variable" to create an other switch that monitors the "tilt" of the head-tracker
 7) if you are monitoring more than one channel(pan and tilt), set the "AND Switch" to the previous logical switch
 8) set in the "SPECIAL FUNCTION" that disables the traces the last created logical switch as input
