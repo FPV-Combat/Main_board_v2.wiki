@@ -57,19 +57,32 @@ Exit menu from the menu's main page by sending long MENU command.
 In battle, you can enter menu too. But the battle menu is limited and there you can only exit from the battle or reboot the board.
 
 ## Step by step configuration using OpenTX (or equivalent)
-What follows is an explanation of one of the ways that you can configure your (OpenTX based) radio.
+What follows is an explanation of one of the ways that you can configure your (OpenTX based) radio mainly using "SPECIAL FUNCTIONS".
 As always many other solutions might produce same result, so this is not intended to be the only right way!
 
-### Basic setup for trigger and menu navigation
-SCOPE: configure 2/3 switches to trigger burst (shoot) and to easily navigate in the menu
-In this example will be used the "SPECIAL FUNCTIONS" for completeness and simplicity.
+### Setting up the trigger
+SCOPE: configure 1 switch to trigger burst (shoot)
 1) create a special function
 2) assign it to the the switch that you want to use as "TRIGGER"
 3) select the type of function "Override"
 4) select the channel that is used as trigger
 5) set value +100 (corresponding to 2000us)
 6) set the checkbox (to enable the function)
+
+example of setup on TX16 with SHOOT function configured:
 ![Screenshot 2024-02-23 090143](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/ecda87e7-a290-4653-bd2c-621676cc08bf)
 
+### Setting up the menu navigation 
+SCOPE: configure 2 switches to easily navigate in the menu
+1) create a special function
+2) assign it to the the switch that you want to use as "MENU UP"
+3) select the type of function "Override"
+4) select the channel that is used as trigger
+5) set value +40 (corresponding to 1700us)
+6) set the checkbox (to enable the function)
+7) repeat steps 1-6 to configure the "MENU DOWN" and using the value +100 (same as trigger)
+
+example of setup on TX16 with SHOOT, MENU UP and MENU DOWN functions configured:
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/b4587b50-9809-4959-bf69-3175f0c29914)
 
 
