@@ -89,10 +89,22 @@ example of setup on TX16 with SHOOT, MENU UP and MENU DOWN functions configured:
 > if your radio doesn't have 2 or more momentary switches, consider to use one unused trimmer switch as momentary buttons!
 > in the example pictures to navigate in the menu is used one "TRIMMER" button (in OpenTx Tu = Throttle trim UP and Td is Throttle trim DOWN)
 
-### Disable trim switch (if want to use to navigate in menu) 
+### Disable trim switch (if want to use a trimmer to navigate in menu) 
 SCOPE: Disable beep and trimmer effect if one trimmer is used to navigate in the menu
 1) navigate to the tab "FLIGHT MODES"
 2) select the desired flight mode (FM0 if you don't use flight modes)
 3) change the desired trimmer switch (most likely the throttle) to setting "--" (DISABLED) leave other trimmers as default (":0" = ENABLED)
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/1b43cae5-2539-4b2d-9fcf-23c49e04e590)
+
+### Brightness control of leds 
+SCOPE: configure 1 knob/slider to control the brightness of addressable leds
+1) navigate to tab "MIXES"
+2) create a new mixer on the trigger channel
+3) (optional) set a name e.g.: "Led br"
+4) "Source" select the desired knob, slider or switch that you want to use to adjust let's brightness
+5) "weight" set to +50%
+6) "Offset" set to -50%
+7) leave the rest as default (or compare with screenshot)
+8) verify that the trigger channel has new range -100/0
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/2629e9dd-e9cf-4cee-b47f-91e84789023b)
 
