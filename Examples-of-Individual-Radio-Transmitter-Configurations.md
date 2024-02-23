@@ -69,13 +69,20 @@ In this setup are implemented all the function exept LED Brightness:
 
 First you have to disable the trim switch in the Flight Phase menue.
 
-(PICTURE)
+![FlightPhases](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/030b6094-97b1-4d89-b98d-40ce433917aa)
+
 
 ### Mixers
 
 Shooting and Menue:
 
 - Its all configured at CH 5 (which is the Channel where the Combat boards Trigger Input is connected to) 
+
+
+![Trigger_Switch](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/1c5c30ee-a693-43eb-a409-aa5c5e18ed98)
+
+
+![Trigger_TU_TD_Mixer](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/3ca46ebc-fd90-4693-ab23-47e75ba9cb4d)
 
 NAME: Trigger (to shoot)
 - Source: SH (its the right momentary switch)  
@@ -99,8 +106,13 @@ Name: Trim UP (short to move up in menue - long to enter menue from zero - long 
 - Function: replace
 
 
-
 ### Logic switches
+![Logical Switches](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/68de4241-5062-42ec-8b40-6b4dfad4ef8e)
+
+### Special Functions
+
+![Special_Functions](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/030b1607-e2b1-46f2-8d13-6d5a29d89c85)
+
 
 
 ## Matteo
