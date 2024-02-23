@@ -71,7 +71,6 @@ SCOPE: configure 1 switch to trigger burst (shoot)
 
 example of setup on TX16 with SHOOT function configured:
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/58a1c21d-9fb6-4f30-b174-5975752735d2)
-![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/d0768a91-ced0-4f45-a51f-6451ae66cc71)
 
 ### Setting up the menu navigation 
 SCOPE: configure 2 switches to easily navigate in the menu
@@ -84,7 +83,8 @@ SCOPE: configure 2 switches to easily navigate in the menu
 7) repeat steps 1-6 to configure the "MENU DOWN" and using the value +100 (same as trigger)
 
 example of setup on TX16 with SHOOT, MENU UP and MENU DOWN functions configured:
-![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/b4587b50-9809-4959-bf69-3175f0c29914)
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/7070b47c-5f6d-445c-91d3-86cf373cf19c)
 
-
-
+> NOTE: 
+> if your radio doesn't have 2 or more momentary switches, consider to use one unused trimmer switch as momentary buttons!
+> in the example pictures to navigate in the menu is used one "TRIMMER" button (in OpenTx Tu = Throttle trim UP and Td is Throttle trim DOWN)
