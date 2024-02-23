@@ -55,7 +55,61 @@ Function: |A|>X
 Source (A): CH13 (PAN)  
 Value (X): 10%  
 
-## Björn
+
+
+## Björn (Taranis X9D OpenTX)
+
+This approach uses mixers and logic switches of the radio.
+
+In this setup are implemented all the function:
+
+* MENU NAVIGATION
+* TRIGGER
+* LED BRIGHTNESS
+* SIGHT DISABLED (when head-tracker is not centered)
+
+### Mixers
+_order is important, later mixer overrides earlier_
+
+Name: **LED**  
+Source: Slider right  
+Function: Add  
+Offset: -50%  
+Weight Up: 50%  
+Weight Down: 50%  
+Output: CH9 (GUN)  
+
+Name: **HIDE**  
+Active condition: PAN AWAY (logic switch)  
+Source: ---  
+Function: Replace  
+Offset: 20%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+Name: **MENU**  
+Active condition: SJ (down)  
+Source: ---  
+Function: Replace  
+Offset: 40%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+Name: **Gun**  
+Active condition: SI (down)  
+Source: SI  
+Function: Replace  
+Output: CH9 (GUN)  
+
+### Logic switches
+
+Name: **PAN AWAY**  
+Function: |A|>X  
+Source (A): CH13 (PAN)  
+Value (X): 10%  
+
 
 ## Matteo
 
