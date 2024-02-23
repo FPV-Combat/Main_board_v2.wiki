@@ -119,7 +119,7 @@ SCOPE: configure switch to disable the sight and traces (mostly used with head-t
 5) select the channel that is used as trigger
 6) set value +20 (corresponding to 1600us)
 7) set the checkbox (to enable the function)
-![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/4c4ffff0-d39d-4928-a729-5c244be7fabb)
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/19b8afeb-5315-425d-abc5-04db23555bcb)
 
 ### Logic switch to disable sight 
 SCOPE: configure one or more logic switch(es) that monitor one channel (e.g. the Pan channel of an head-tracker) and compare the value to a fixed parameter.
