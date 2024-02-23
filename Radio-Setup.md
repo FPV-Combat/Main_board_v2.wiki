@@ -62,25 +62,27 @@ As always many other solutions might produce same result, so this is not intende
 
 ### Setting up the trigger
 SCOPE: configure 1 switch to trigger burst (shoot)
-1) create a special function
-2) assign it to the the switch that you want to use as "TRIGGER"
-3) select the type of function "Override"
-4) select the channel that is used as trigger
-5) set value +100 (corresponding to 2000us)
-6) set the checkbox (to enable the function)
+1) navigate to tab "SPECIAL FUNCTIONS"
+2) create a special function
+3) assign it to the the switch that you want to use as "TRIGGER"
+4) select the type of function "Override"
+5) select the channel that is used as trigger
+6) set value +100 (corresponding to 2000us)
+7) set the checkbox (to enable the function)
 
 example of setup on TX16 with SHOOT function configured:
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/58a1c21d-9fb6-4f30-b174-5975752735d2)
 
 ### Setting up the menu navigation 
 SCOPE: configure 2 switches to easily navigate in the menu
-1) create a special function
-2) assign it to the the switch that you want to use as "MENU UP"
-3) select the type of function "Override"
-4) select the channel that is used as trigger
-5) set value +40 (corresponding to 1700us)
-6) set the checkbox (to enable the function)
-7) repeat steps 1-6 to configure the "MENU DOWN" and using the value +100 (same as trigger)
+1) navigate to tab "SPECIAL FUNCTIONS"
+2) create a special function
+3) assign it to the the switch that you want to use as "MENU UP"
+4) select the type of function "Override"
+5) select the channel that is used as trigger
+6) set value +40 (corresponding to 1700us)
+7) set the checkbox (to enable the function)
+8) repeat steps 2-7 to configure the "MENU DOWN" and using the value +100 (same as trigger)
 
 example of setup on TX16 with SHOOT, MENU UP and MENU DOWN functions configured:
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/7070b47c-5f6d-445c-91d3-86cf373cf19c)
@@ -107,4 +109,28 @@ SCOPE: configure 1 knob/slider to control the brightness of addressable leds
 7) leave the rest as default (or compare with screenshot)
 8) verify that the trigger channel has new range -100/0
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/2629e9dd-e9cf-4cee-b47f-91e84789023b)
+
+### Disable sight and traces 
+SCOPE: configure switch to disable the sight and traces (mostly used with head-tracker when not centered)
+1) navigate to tab "SPECIAL FUNCTIONS"
+2) create a special function
+3) assign it to the the switch that you want to use to hide (might also be a "logic switch")
+4) select the type of function "Override"
+5) select the channel that is used as trigger
+6) set value +20 (corresponding to 1600us)
+7) set the checkbox (to enable the function)
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/4c4ffff0-d39d-4928-a729-5c244be7fabb)
+
+### Logic switch to disable sight 
+SCOPE: configure one or more logic switch(es) that monitor one channel (e.g. the Pan channel of an head-tracker) and compare the value to a fixed parameter.
+The effect is that when using an head-tracker the sight and bullet's traces will be visible only when the camera is centered (more realistic).
+1) navigate to tab "LOGICAL SWITCHES"
+2) create a new logical switch
+3) "comparison type..." set to "|a|>x"
+4) "first variable" select the channel that you want to monitor (e.g. the pan of an head tracker)
+5) "second variable..." set to 10% 
+6) (optional) repeat steps 2-5 and change the "first variable" to create an other switch that monitors the "tilt" of the head-tracker
+7) if you are monitoring more than one channel(pan and tilt), set the "AND Switch" to the previous logical switch
+8) set in the "SPECIAL FUNCTION" that disables the traces the last created logical switch as input
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/1aae67ae-45b6-4510-a1d7-e24d02320116)
 
