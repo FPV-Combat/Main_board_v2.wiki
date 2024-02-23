@@ -57,6 +57,9 @@ In battle, you can enter menu too. But the battle menu is limited and there you 
 
 # Examples of Individual Radio Transmitter Configurations
 
+- [Yurii (FrSky X20S EthOS)](Yurii-radio-configuration example)
+- [Matteo (FrSky X9D and Radiomaster OpenTX)](Matteo-radio-configuration example)
+
 ## Yurii (FrSky X20S EthOS)
 
 ### Mixers
