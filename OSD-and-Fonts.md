@@ -66,7 +66,7 @@ In goggles, you must load/update custom fonts via goggles menu and then choose o
 _Steps below assume you use MSP pass-through with INAV flight controller_
 
 First you decide about whether to use the Short or Full combat font set, as explained further up on this wiki page.  
-Then, depending on your FPV camera resolution mode, you will need either a HD (720px) or FHD ("Full HD" 1080px) version of the desired combat font set. If you will alter between HD and FHD camera resolution then you will need both sets (but as for now, likely due to a HDZero goggle bug, you might need to manually switch between HD/FHD combat fonts).
+Then, depending on your FPV camera resolution mode, you will need either a HD (720px) or FHD ("Full HD" 1080px) version of the desired combat font set. If you will alter between HD and FHD camera resolution then you will need both sets.
 
 #### Install custom font in HDZero goggles
 
@@ -80,8 +80,6 @@ Now rename the file on the SD card:
 * FHD font file: INAV_FHD_000.bmp
 
 Insert the SD card into the goggles and restart.
-
-As mentioned before, it might not work well to keep both HD and FHD file on the SD card. Experience has indicated FW crash tendency when attempting to start / switch between HD/FHD camera settings. So you might have to change font file on the SD card if you decide to change camera resolution. Hopefully this bug will be fixed in future goggle firmware versions.
 
 Note 1: As far as we know, only two HDZero camera models are able to produce FHD (1080p) today: Micro 2 and Micro 3 (produced by Runcam). All other cameras are non FHD.
 
