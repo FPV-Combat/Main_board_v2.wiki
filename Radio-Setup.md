@@ -10,6 +10,7 @@ The PWM signal is expected to be 50Hz with pulse of 950us (-100%) to 2050us (+10
 
 Either connect TRIG pin directly to your receiver or wire it via a flight controller.  
 Assign a separate channel for this signal in your radio controlled by (preferably) a momentary switch.
+> Note: Usually CH6 or higher would be used for trigger function. The examples below use CH1 (non standard).
 
 The TRIG signal pulse width (1000-2000us) controls what function is activated of the combat system.  
 Check some [examples of individual radio configurations](Examples-of-Individual-Radio-Transmitter-Configurations) used by some of us.
