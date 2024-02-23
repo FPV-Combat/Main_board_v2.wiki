@@ -60,3 +60,6 @@ In battle, you can enter menu too. But the battle menu is limited and there you 
 What follows is an explanation of one of the ways that you can configure your (OpenTX based) radio.
 As always many other solutions might produce same result, so this is not intended to be the only right way!
 
+### basic setup for trigger and menu navigation
+SCOPE: configure 2/3 switches to trigger burst (shoot) and to easily navigate in the manu
+
