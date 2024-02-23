@@ -7,7 +7,11 @@ Remember that especially when using OpenTX (or similar operation systems) there 
 
 ## Yurii (FrSky X20S EthOS)
 This approach uses mainly mixers of the radio.
-In this setup are implemented all the function: MENU NAVIGATION, TRIGGER, LED BRIGHTNESS and SIGHT DISABLED when head-tracker is not centered.
+In this setup are implemented all the function: 
+* MENU NAVIGATION
+* TRIGGER
+* LED BRIGHTNESS
+* SIGHT DISABLED (when head-tracker is not centered)
 
 ### Mixers
 _order is important, later mixer overrides earlier_
