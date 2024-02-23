@@ -70,7 +70,8 @@ SCOPE: configure 1 switch to trigger burst (shoot)
 6) set the checkbox (to enable the function)
 
 example of setup on TX16 with SHOOT function configured:
-![Screenshot 2024-02-23 090143](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/ecda87e7-a290-4653-bd2c-621676cc08bf)
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/58a1c21d-9fb6-4f30-b174-5975752735d2)
+![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/d0768a91-ced0-4f45-a51f-6451ae66cc71)
 
 ### Setting up the menu navigation 
 SCOPE: configure 2 switches to easily navigate in the menu
@@ -84,5 +85,6 @@ SCOPE: configure 2 switches to easily navigate in the menu
 
 example of setup on TX16 with SHOOT, MENU UP and MENU DOWN functions configured:
 ![image](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/b4587b50-9809-4959-bf69-3175f0c29914)
+
 
 
