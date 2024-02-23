@@ -23,6 +23,6 @@ Keep reading and discover more!
 - [LED Strip](LED-Strip)
 - [Community](Community)
 - [Builds](Builds)
-- [Related Projects](RelatedProjects)
+- [Related Projects](Related-Projects)
 - [FAQ](FAQ)
 
