@@ -1,3 +1,5 @@
+![Logo_1](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/2551f211-f3f4-43b3-bde0-80b5d763771d)
+
 # Overview
 Here is a collection of example of the radio configuration used by some of us that allows to navigate the new FPV Combat menu directly from the transmitter.
 Remember that especially when using OpenTX (or similar operation systems) there might be multiple ways to achieve the same result, so what follow are just some of the possible alternatives, but any other solution that will allow you to generate the two signals(1.7 and 2.0mS) on the trigger channel will work just fine!
