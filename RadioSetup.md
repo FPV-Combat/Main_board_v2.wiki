@@ -1,3 +1,5 @@
+![FPV_COMBAT_LOGO2](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/70aa5d0e-5394-4a31-9565-565307199ba1)
+
 # Radio setup
 
 ## Overview
