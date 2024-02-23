@@ -12,6 +12,7 @@ Either connect TRIG pin directly to your receiver or wire it via a flight contro
 Assign a separate channel for this signal in your radio controlled by (preferably) a momentary switch.
 
 The TRIG signal pulse width (1000-2000us) controls what function is activated of the combat system.  
+Check some [examples of individual radio configurations](Examples-of-Individual-Radio-Transmitter-Configurations) used by some of us.
 
 ## Pulse Ranges
 
@@ -55,4 +56,3 @@ Exit menu from the menu's main page by sending long MENU command.
 
 In battle, you can enter menu too. But the battle menu is limited and there you can only exit from the battle or reboot the board.
 
-[Examples of Individual Radio Transmitter Configurations](Examples-of-Individual-Radio-Transmitter-Configurations)
