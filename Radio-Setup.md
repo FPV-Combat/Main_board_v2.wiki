@@ -1,8 +1,6 @@
 ![FPV_COMBAT_LOGO2](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/70aa5d0e-5394-4a31-9565-565307199ba1)
 
-# Radio setup
-
-## Overview
+# Overview
 
 FPV Combat system functions controlled by PWM signal read from TRIG pin on combat boards.  
 The PWM signal is expected to be 50Hz with pulse of 950us (-100%) to 2050us (+100%). 
@@ -15,7 +13,7 @@ Assign a separate channel for this signal in your radio controlled by (preferabl
 
 The TRIG signal pulse width (1000-2000us) controls what function is activated of the combat system.  
 
-### Pulse Ranges
+## Pulse Ranges
 
 Table below gives overview of supported pulse widths and how they are interpreted by combat board firmware.  
 Configure your radio transmitter so send pulses as shown in "Radio Config" column.  
@@ -28,26 +26,26 @@ PWM pulses can come with jitter or read with some error by firmware, so each fun
 | MENU (up, back)       | 1700          | 1650-1750   | Long press to enter OSD menu, then short press for UP and long for BACK |
 | SHOOT (down, enter)   | 2000          | 1850-2050   | Long press to ARM. When in menu: short press DOWN, long press ENTER     |
 
-### Basic Operation
+## Basic Operation
 
 For **basic functionality** (arming and shooting) configure your radio transmitter to send SHOOT command.  
 Upon boot, the board is _unarmed_. To _arm_ you need to generate continuous SHOOT signal on TRIG channel for at least 2 seconds. Board beeps twice, armed and is combat ready now.  
 You then can activate guns (shoot) by generating SHOOT command. Short press is enough to shoot once, you can shoot continuously too by holding trigger. Mind the ammo though.  
 If no other commands configured, the boards stay armed until power cycled.
 
-### Control LEDs Brightness
+## Control LEDs Brightness
 
 [Addressable LED strips](LEDStrip) can be connected to the combat boards to indicate life, ammo and combat events.  
 You can control LED brightness by sending LED command with pulse of desired width, see table above.  
 It is convenient to control LED brightness with a Pot or Slider on radio transmitter.
 
-### Hide Sight and Traces
+## Hide Sight and Traces
 
 It may be confusing with head tracking setup to have sight/crosshairs and bullet traces shown on OSD when pilot looks aside.  
 That's why we implemented a command to temporarily hide such OSD elements.  
 Configure a logic function or a mixer in your radio transmitter to send HIDE command when pan is off-center.
 
-### Show and Navigate OSD Menu
+## Show and Navigate OSD Menu
 
 Combat system can be configured by different means: desktop companion, gadget and also via built-in OSD menu.
 To enter menu, please send MENU command continuously for at least 2 seconds. After two beeps the menu appears on the screen.  
@@ -57,11 +55,11 @@ Exit menu from the menu's main page by sending long MENU command.
 
 In battle, you can enter menu too. But the battle menu is limited and there you can only exit from the battle or reboot the board.
 
-## Examples of Individual Radio Transmitter Configurations
+# Examples of Individual Radio Transmitter Configurations
 
-### Yurii (FrSky X20S EthOS)
+## Yurii (FrSky X20S EthOS)
 
-#### Mixers
+### Mixers
 _order is important, later mixer overrides earlier_
 
 Name: **LED**  
@@ -96,16 +94,16 @@ Source: SI
 Function: Replace  
 Output: CH9 (GUN)  
 
-#### Logic switches
+### Logic switches
 
 Name: **PAN AWAY**  
 Function: |A|>X  
 Source (A): CH13 (PAN)  
 Value (X): 10%  
 
-### Björn
+## Björn
 
-### Matteo
+## Matteo
 
-### Tomas
+## Tomas
 
