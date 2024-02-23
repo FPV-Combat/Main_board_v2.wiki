@@ -106,7 +106,8 @@ Name: Trim UP (short to move up in menue - long to enter menue from zero - long 
 - Function: replace
 
 
-### Logic switches
+### Logic switches ( to disable Crosshair and Tracers when Headtracker is moved a certain level to right or left)
+
 ![Logical Switches](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/68de4241-5062-42ec-8b40-6b4dfad4ef8e)
 
 ### Special Functions
