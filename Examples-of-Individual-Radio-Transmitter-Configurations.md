@@ -1,0 +1,57 @@
+# Overview
+Here is a collection of example of the radio configuration used by some of us that allows to navigate the new FPV Combat menu directly from the transmitter.
+Remember that especially when using OpenTX (or similar operation systems) there might be multiple ways to achieve the same result, so what follow are just some of the possible alternatives, but any other solution that will allow you to generate the two signals(1.7 and 2.0mS) on the trigger channel will work just fine!
+
+
+## Yurii (FrSky X20S EthOS)
+This approach uses mainly mixers of the radio.
+In this setup are implemented all the function: MENU NAVIGATION, TRIGGER, LED BRIGHTNESS and SIGHT DISABLED when head-tracker is not centered.
+
+### Mixers
+_order is important, later mixer overrides earlier_
+
+Name: **LED**  
+Source: Slider right  
+Function: Add  
+Offset: -50%  
+Weight Up: 50%  
+Weight Down: 50%  
+Output: CH9 (GUN)  
+
+Name: **HIDE**  
+Active condition: PAN AWAY (logic switch)  
+Source: ---  
+Function: Replace  
+Offset: 20%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+Name: **MENU**  
+Active condition: SJ (down)  
+Source: ---  
+Function: Replace  
+Offset: 40%  
+Weight Up: 0%  
+Weight Down: 0%  
+Output: CH9 (GUN)  
+
+Name: **Gun**  
+Active condition: SI (down)  
+Source: SI  
+Function: Replace  
+Output: CH9 (GUN)  
+
+### Logic switches
+
+Name: **PAN AWAY**  
+Function: |A|>X  
+Source (A): CH13 (PAN)  
+Value (X): 10%  
+
+## Björn
+
+## Matteo
+
+## Tomas
+
