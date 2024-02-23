@@ -1,20 +1,18 @@
 
 ![FPV_COMBAT_LOGO2](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/70aa5d0e-5394-4a31-9565-565307199ba1)
 
-# OSD and Fonts
-
 To make most of FPV Combat system, it is recommended to use combat OSD (Pins: MSP for digital and OSD for analog).  
 With OSD you can see your lives, ammo, score, easily configure different settings via menu.
 
 Note: There two other ways to configure FPV Combat board settings: Desktop companion and [Gadget](https://github.com/ysoldak/fpvc-gadget).
 
-## Analog OSD
+# Analog OSD
 
 Font (character map) in analog case is flashed to onboard OSD chip and can't be changed.
 
-## Digital OSD
+# Digital OSD
 
-### Overview
+## Overview
 
 In digital case, OSD is implemented via MSP DisplayPort extension.  
 As of now, FPV Combat system supports: WTFOS, Walksnail and HDZero.  
@@ -25,7 +23,7 @@ You need FPV Combat board V2.6 (HW2.6) for Digital OSD to work (only this board 
 Basic Digital OSD works out-of-the-box. We are limited to letters and numbers in this case, no nice icons are displayed.  
 Nicer OSD with colourful icons, shooting traces, etc can be enabled in INTERFACE submenu.
 
-### Formats
+## Formats
 
 Fonts are handled differently on different digital FPV video systems.
 - WTFOS (rooted DJI V1/V2 goggles) uses set of .bin files;
@@ -46,31 +44,31 @@ Short version of FPV Combat font does not overwrite any characters, even in INAV
 
 Since digital fonts are basically images, feel free to edit our example font for your taste. Make nicer icons, bundle them in your font version and share with the community!
 
-### Install fonts
+## Install fonts
 
 Download example fonts for your system from digital-fonts-tools repository (link above) or make your own!  
 
-#### WTFOS
+### WTFOS
 
 Copy four `.bin` files to the root of SD card that you insert into goggles later.  
 If you use flight controller together with combat board (msp pass through), you need to add respective designators to the file names.
 
 Example: `font_inav_hd.bin` would be one of 4 files renamed from original `font_hd.bin`
 
-#### Walksnail
+### Walksnail
 
 Custom fonts must be placed in "userfont" directory on the SD card.  
 Do not forget to sync `font_update.ini` file with eventual changes you made.  
 In goggles, you must load/update custom fonts via goggles menu and then choose one of installed custom fonts.
 
-#### HDZero  
+### HDZero  
 
 _Steps below assume you use MSP pass-through with INAV flight controller_
 
 First you decide about whether to use the Short or Full combat font set, as explained further up on this wiki page.  
 Then, depending on your FPV camera resolution mode, you will need either a HD (720px) or FHD ("Full HD" 1080px) version of the desired combat font set. If you will alter between HD and FHD camera resolution then you will need both sets (but as for now, likely due to a HDZero goggle bug, you might need to manually switch between HD/FHD combat fonts).
 
-##### Install custom font in HDZero goggles
+#### Install custom font in HDZero goggles
 
 On the goggles SD card, using a computer, copy the desired combat font file to your goggle SD card.  
 The path is `resource/OSD/FC/`
