@@ -6,7 +6,7 @@
 To make most of FPV Combat system, it is recommended to use combat OSD (Pins: MSP for digital and OSD for analog).  
 With OSD you can see your lives, ammo, score, easily configure different settings via menu.
 
-Note: There two other ways to configure FPV Combat board settings: Desktop companion and [Gadget](https://github.com/ysoldak/fpvc-gadget)._
+Note: There two other ways to configure FPV Combat board settings: Desktop companion and [Gadget](https://github.com/ysoldak/fpvc-gadget).
 
 ## Analog OSD
 
