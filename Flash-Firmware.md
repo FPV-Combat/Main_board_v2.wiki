@@ -21,27 +21,37 @@ Please check your local conditions regarding `COM` port number and path to your 
 
 
 ## Flash firmware
-### Flash 2.6.0 firmware on HW 2.6 board
+
+Steps:
+1. Download latest [avrdude](https://github.com/avrdudes/avrdude/releases) release, unzip
+2. Download latest [FPV Combat firmware](https://github.com/FPV-Combat/Main_board_v2/releases) `.hex` file for your board
+3. Put `.hex` file into the same folder there `avrdude.exe` file is
+4. Open PowerShell in that same folder
+5. Copy-paste and run (press Enter) one of commands below
+6. ???
+7. DONE! You are awesome!
+
+### Flash firmware on HW 2.6 board
 
 ```
-.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW26_2.6.0.hex:i
+.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW26_V2.6.2.hex:i
 ```
 
-### Flash 2.6.0 firmware on HW 2.5 board
+### Flash firmware on HW 2.5 board
 
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_2.6.0.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.6.2.hex:i
 ```
 
 ### Flash "Fix" firmware on HW 2.5 board
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_2.6.0_Fix.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.6.0_Fix.hex:i
 ```
 
-### Flash Firmware to FPV Combat TestStation (2.5 Hardware)
+### Flash firmware on [FPV Combat Target](https://github.com/ysoldak/fpvc-target/releases) (2.5 Hardware)
 
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\fpvc-test-station-1.1.1.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombatTarget-HW25-V1.1.3.hex:i
 ```
 
 
