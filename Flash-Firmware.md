@@ -22,7 +22,6 @@ Please check your local conditions regarding `COM` port number and path to your 
 
 ## Flash firmware
 
-Steps:
 1. Download latest [avrdude](https://github.com/avrdudes/avrdude/releases) release, unzip
 2. Download latest [FPV Combat firmware](https://github.com/FPV-Combat/Main_board_v2/releases) `.hex` file for your board
 3. Put `.hex` file into the same folder there `avrdude.exe` file is
