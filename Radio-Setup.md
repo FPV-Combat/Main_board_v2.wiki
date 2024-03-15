@@ -3,10 +3,7 @@
 # Overview
 
 FPV Combat system functions controlled by PWM signal read from TRIG pin on combat boards.  
-The PWM signal is expected to be 50Hz with pulse of 950us (-100%) to 2050us (+100%). 
-
-> Note: It is usually possible to configure higher refresh rates (up to 330Hz) for PWM signal in radio systems.  
-> These may or may not work, while standard 50Hz is tested and reliable.
+The PWM signal is expected to be 950us (-100%) to 2050us (+100%). 
 
 Either connect TRIG pin directly to your receiver or wire it via a flight controller.  
 Assign a separate channel for this signal in your radio controlled by (preferably) a momentary switch.
