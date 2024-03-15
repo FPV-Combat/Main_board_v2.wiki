@@ -74,6 +74,7 @@ On the goggles SD card, using a computer, copy the desired combat font file to y
 The path is `resource/OSD/FC/`
 
 If the path does not exist, please create it.
+> Note: As per today we lack a ready to download HD combat font for HDZero, but the FHD font is available and works well.
 
 Now rename the file on the SD card:
 * HD font file: INAV_000.bmp
