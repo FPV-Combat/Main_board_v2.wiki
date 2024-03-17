@@ -75,13 +75,13 @@ You can try and restore "bricked" board following steps below.
 ### Restore HW 2.6 board
 ```
 .\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -e -Ulock:w:0xFF:m -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m
-.\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -Uflash:w:./binaries/boot/optiboot_m328pb.hex:i -Ulock:w:0xCF:m
+.\avrdude.exe -v -patmega328pb -cstk500v1 -P COM1 -b19200 -Uflash:w:.\optiboot_m328pb.hex:i -Ulock:w:0xCF:m
 ```
 
 ### Restore HW 2.5 board
 ```
 .\avrdude.exe -v -patmega328p -cstk500v1 -P COM1 -b19200 -e -Ulock:w:0xFF:m -Uefuse:w:0xFD:m -Uhfuse:w:0xDA:m -Ulfuse:w:0xFF:m
-.\avrdude.exe -v -patmega328p -cstk500v1 -P COM1 -b19200 -Uflash:w:./binaries/boot/optiboot_m328p.hex:i -Ulock:w:0xCF:m
+.\avrdude.exe -v -patmega328p -cstk500v1 -P COM1 -b19200 -Uflash:w:.\optiboot_m328p.hex:i -Ulock:w:0xCF:m
 ```
 
 ## Bonus, read flash and fuses, may be requested by the dev team for debugging tricky cases
