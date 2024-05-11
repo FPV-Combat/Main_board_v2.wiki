@@ -25,7 +25,7 @@ Please check your local conditions regarding `COM` port number and path to your 
 1. Download latest [avrdude](https://github.com/avrdudes/avrdude/releases) release, unzip
 2. Download latest [FPV Combat firmware](https://github.com/FPV-Combat/Main_board_v2/releases) `.hex` file for your board
 3. Put `.hex` file into the same folder there `avrdude.exe` file is
-4. Open PowerShell in that same folder
+4. [Open PowerShell in that same folder](https://youtu.be/mDth3LxaODY?si=ylzXFSTXiUGEw-lX)
 5. Copy-paste and run (press Enter) one of commands below
 6. ???
 7. DONE! You are awesome!
