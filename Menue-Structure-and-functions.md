@@ -1,4 +1,4 @@
-# Enter Menue with a long press of the button that you programmed to send 1700 on the Trigger-Channel
+****Enter Menue with a long press of the button that you programmed to send 1700 on the Trigger-Channel
 
 ****1. Battle****
 
