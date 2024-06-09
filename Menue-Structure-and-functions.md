@@ -8,13 +8,13 @@
 
 * Ammo (1-255) >>> Defines how often you can shoot
 
-#### 10 Points can be distributed between 1.Shoot Power, 2.Shoot Rate and Defense 
+#### 10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and Defense 
 
-* Shoot Power (0-10) >>> Defines the Caliber/Damage of the "bullets" you are shooting. 
+* Shoot Power (1-8) >>> Defines the Caliber/Damage of the "bullets" you are shooting. 
 
-* Shoot Rate (0-10) >>> Defines the length of the burst you are shooting.
+* Shoot Rate (1-8) >>> Defines the length of the burst you are shooting.
 
-* Defense (0-10) >>> Defines the level of Armor you have to withstand incomming bullets.
+* Defense (1-8) >>> Defines the level of Armor you have to withstand incomming bullets.
 
 
 *****2. Display*****
