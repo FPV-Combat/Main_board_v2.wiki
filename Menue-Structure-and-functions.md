@@ -2,17 +2,19 @@
 
 *****1. Battle*****
 
-* Team
+* Team >>> Defines to which Team you are assigned
 
-* Life (1-255)
+* Life (1-255) >>> Defines Numbers of Lives - will be reduces when you get hit by other players
 
-* Ammo (1-255)
+* Ammo (1-255) >>> Defines how often you can shoot
 
-* Shoot Power (0-10)
+#### 10 Points can be distributed between 1.Shoot Power, 2.Shoot Rate and Defense 
 
-* Shoot Rate (0-10)
+* Shoot Power (0-10) >>> Defines the Caliber/Damage of the "bullets" you are shooting. 
 
-* Defense (0-10)
+* Shoot Rate (0-10) >>> Defines the length of the burst you are shooting.
+
+* Defense (0-10) >>> Defines the level of Armor you have to withstand incomming bullets.
 
 
 *****2. Display*****
