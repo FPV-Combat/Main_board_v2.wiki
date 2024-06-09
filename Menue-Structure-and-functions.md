@@ -19,7 +19,7 @@ __(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and
 
 *****2. Display*****
 
-* Name >>> Here you can define the name that gets displayed in your OSD
+* Name >>> Here you can define the name (10 Characters) that gets displayed in your OSD
 
 * Canvas Size
      1. 30x16
