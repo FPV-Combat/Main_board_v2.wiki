@@ -8,7 +8,7 @@
 
 * Ammo (1-255) >>> Defines how often you can shoot
 
-#### 10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and Defense 
+__(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and Defense)
 
 * Shoot Power (1-8) >>> Defines the Caliber/Damage of the "bullets" you are shooting. 
 
