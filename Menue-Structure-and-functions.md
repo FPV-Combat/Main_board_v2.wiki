@@ -2,7 +2,7 @@
 
 *****1. Battle*****
 
-* Team >>> Defines to which Team you are assigned Range is A,B,C,D,E (F is reserved for Groundtarget, etc.)
+* ****Team**** >>> Defines to which Team you are assigned Range is A,B,C,D,E (F is reserved for Groundtarget, etc.)
 
 * Life (1-255) >>> Defines Numbers of Lives - will be reduces when you get hit by other players
 
