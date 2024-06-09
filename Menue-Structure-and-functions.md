@@ -19,7 +19,7 @@ __(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and
 
 *****2. Display*****
 
-* Name
+* Name >>> Here you can define the name that gets displayed in your OSD
 
 * Canvas Size
      1. 30x16
@@ -27,17 +27,17 @@ __(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and
      3. 60x22
 
 * OSD Icons
-     1. Full
-     2. Short
-     3. OFF
+     1. Full >>> Set this up to get the full nice OSD when you installed the corresponding FPV-Combat font on your goggles
+     2. Short >> 
+     3. OFF >>> Disables OSD
 
-* Pilot
+* Pilot >>> Set up the Icon for your Pilot which will be displayed in your OSD
 
-* Model
+* Model >>> Set up the Icon for your Model which will be displayed in your OSD
 
-* Sight
+* Sight >>> Set up your prefered style of Crosshair/Sight
 
-* Debug Info
+* Debug Info >>> Turn display of Debug Info On/OFF
      1. ON
      2. OFF
 
