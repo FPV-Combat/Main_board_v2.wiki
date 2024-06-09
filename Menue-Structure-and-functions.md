@@ -44,26 +44,26 @@ __(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and
      
 *****3. Effects*****
 
-* Alive
+* Alive >>> defines the steate of the manipulated PWM Channel while you are alive
      1. Pass
      2. Custom (900-2100)
 
-* Dead
+* Dead >>> defines the effect on the manipulated PWM Channel when you are dead (no lives left)
      1. Pass
      2. Custom (900-2100)
 
-* Hit
+* Hit >>> defines the effect on the manipulated PWM Channel when you get hit
      1. Pass
      2. Custom (900-2100)
 
 
 *****4. Hardware*****
 
-* Team LEDS (0-255)
+* Team LEDS (0-255) >>> Displays the Team color depending on your Team letter
 
-* Info LEDS (1-50)
+* Info LEDS (1-50) >>> The amount of the set up Info LEDS gets devided by 2 and displays half - lives(green) and half Ammo(blue)
 
-* Voltage
+* Voltage >>> here you can calibrate the voltage reading that is displayed in your OSD
 
 * HC12 Pins
      1. Off
