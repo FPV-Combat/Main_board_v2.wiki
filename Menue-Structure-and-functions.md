@@ -35,7 +35,7 @@ _(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and 
 
 * ****Model**** >>> Set up the Icon for your Model which will be displayed in your OSD
 
-* ****Sight**** >>> Set up your prefered style of Crosshair/Sight
+* ****Sight**** >>> Set up your prefered style of Crosshair/Sight which will be displayed in your OSD
 
 * ****Debug Info**** >>> Turn display of Debug Info On/OFF
      1. ON
@@ -61,19 +61,19 @@ _(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and 
 
 * ****Team LEDS (0-255)**** >>> Displays the Team color depending on your Team letter
 
-* ****Info LEDS (1-50)**** >>> The amount of the set up Info LEDS gets devided by 2 and displays half - lives(green) and half Ammo(blue)
+* ****Info LEDS (1-50)**** >>> The amount of the set up Info LEDS gets divided by 2 and displays half - Lives(green) and half Ammo(blue)
 
 * ****Voltage**** >>> here you can calibrate the voltage reading that is displayed in your OSD
 
 * ****HC12 Pins****
      1. Off
-     2. CSP
+     2. CSP >>> Combat Serial Protocol
      3. MSP-AU
      4. MSP-FC
 
 * ****I2C Pins****
-     1. I2C
-     2. CSP
+     1. I2C >>> Used for Pyro Board for example
+     2. CSP >>> Combat Serial Protocol
 
 * ****MSP Pins****
      1. Auto
