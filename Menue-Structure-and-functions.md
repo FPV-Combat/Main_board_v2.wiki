@@ -22,9 +22,11 @@ _(10 Points in total can be distributed between 1.Shoot Power, 2.Shoot Rate and 
 * ****Name**** >>> Here you can define the name (10 Characters) that gets displayed in your OSD
 
 * ****Canvas Size****
-     1. 30x16
-     2. 53x20
-     3. 60x22
+     1. 30x16 (SD)
+     2. 50x18 (HDZero)
+     3. 30x16c (HDZero SD)
+     2. 60x22 (WTFOS)
+     3. 53x20 (Walksnail Avatar)
 
 * ****OSD Icons****
      1. Full >>> Set this up to get the full nice OSD when you installed the corresponding FPV-Combat font on your goggles
