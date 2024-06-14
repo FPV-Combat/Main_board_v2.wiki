@@ -7,4 +7,5 @@
 ![FPVC_V2 6_Analog_full](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/e6adc24b-ce39-434e-aa06-416386876cd6)
 ### **HOW TO CONNECT MULTIPLE SENSORS:**
 ![Sensor - series](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/d1aa8fd6-6f0b-4ffe-ba6c-87cb80e87b82)
+### **HOW TO for OSD-Passthrough in combination with a FLightcontroller:**
 ![FPVC_V2 6_Digital_OSD_PASSTHROUGH](https://github.com/FPV-Combat/Main_board_v2/assets/95625836/7501140a-9a18-4ff5-9ac1-e1dc317adc76)
