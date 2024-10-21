@@ -33,18 +33,29 @@ Please check your local conditions regarding `COM` port number and path to your 
 ### Flash firmware on HW 2.6 board
 
 ```
-.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW26_V2.7.0.hex:i
+.\avrdude.exe -v -patmega328pb -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW26_V2.8.0.hex:i
 ```
 
 ### Flash firmware on HW 2.5 board
 
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.7.0.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.8.0.hex:i
+```
+
+### Flash firmware on HW 2.4 board
+
+```
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b57600 -D -Uflash:w:.\FPVCombat_HW25_V2.8.0.hex:i
 ```
 
 ### Flash "Fix" firmware on HW 2.5 board
 ```
-.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.7.0_Fix.hex:i
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b115200 -D -Uflash:w:.\FPVCombat_HW25_V2.6.0_Fix.hex:i
+```
+
+### Flash "Fix" firmware on HW 2.4 board
+```
+.\avrdude.exe -v -patmega328p -carduino -P COM1 -b57600 -D -Uflash:w:.\FPVCombat_HW25_V2.6.0_Fix.hex:i
 ```
 
 ### Flash firmware on [FPV Combat Target](https://github.com/ysoldak/fpvc-target/releases) (2.5 Hardware)
