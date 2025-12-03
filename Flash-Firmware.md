@@ -28,9 +28,9 @@ The firmware can be updated EXCLUSIVELY with board physically connected to the P
 3. Connect the board using standard micro USB cable
 
 
-## Flash firmware
+## Flashing the firmware
 
-### Flash firmware using the GUI (FPV Combat configurator)
+### ...using the GUI (FPV Combat configurator)
 This is the simplest way to update the firmware on your board, it works with the embedded USB port and also when using a Serial adapter (as described later in this page).
 
 1. Download the latest [FPVC GUI](https://github.com/FPV-Combat/FPVC-GUI/releases) available
@@ -44,7 +44,7 @@ This is the simplest way to update the firmware on your board, it works with the
 
 <img width="915" height="715" alt="FW update FPVC GUI" src="https://github.com/user-attachments/assets/21fd2b37-44d8-41bc-a53a-418108f7f5bb" />
 
-### Flash firmware manually (for advanced users)
+### ...manually (for advanced users)
 
 1. Download latest [avrdude](https://github.com/avrdudes/avrdude/releases) release, unzip
 2. Download latest [FPV Combat firmware](https://github.com/FPV-Combat/Main_board_v2/releases) `.hex` file for your board
