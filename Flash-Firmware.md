@@ -10,8 +10,15 @@ _Later we add instructions how to flash firmware with GUI tools, the commands he
 
 Please check your local conditions regarding `COM` port number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used `COM1` and the hex file placed in the same directory as `avrdude.exe`
 
+<img width="4000" height="90" alt="Untitled" src="https://github.com/user-attachments/assets/d9b80630-2b1b-4d1b-adc4-bb64cef94657" />
+
+Some older board's versions require and hardware modification, it is manadory otherwise the system will not work properly!
+Boards starting from  version 2.6 don't require any action for the other controllers all information are available [here](https://github.com/FPV-Combat/Main_board_v2/wiki/HW-modification).
+<img width="3229" height="40" alt="Note - line " src="https://github.com/user-attachments/assets/7c51614b-9d4c-48ec-96f5-cf5330e793f4" />
+
+
 ## Wiring connection V2.4, V2.5 and MICRO
-![Standard V2 4 - FW udate procedure](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/c1a35ccd-15c6-4f26-942e-28a2c4930c17)
+![Standard V2 4 - FW update procedure](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/c1a35ccd-15c6-4f26-942e-28a2c4930c17)
 
 
 ## Wiring connection for V2.6
@@ -29,6 +36,8 @@ Please check your local conditions regarding `COM` port number and path to your 
 5. Copy-paste and run (press Enter) one of commands below
 6. ???
 7. DONE! You are awesome!
+
+
 
 ### Flash firmware on HW 2.6 board
 
