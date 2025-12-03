@@ -6,14 +6,15 @@ All instructions are for the latest `HW 2.6` and `Windows PowerShell` by default
 Note: Replace `COM1` in commands below with actual COM port your board (or boot loader flasher) is connected to.  
 Note: You'll need [avrdude](https://github.com/avrdudes/avrdude/releases) executable, for all tasks below.
 
-_Later we add instructions how to flash firmware with GUI tools, the commands here are to fall back to when everything else fails._
+_The commands here are to fall back to when everything else fails._
 
 Please check your local conditions regarding `COM` port number and path to your hex file as well as maybe needed adjustments to the filename that you want to flash - here in the example we used `COM1` and the hex file placed in the same directory as `avrdude.exe`
 
 <img width="4000" height="90" alt="Untitled" src="https://github.com/user-attachments/assets/d9b80630-2b1b-4d1b-adc4-bb64cef94657" />
 
-Some older board's versions require and hardware modification, it is manadory otherwise the system will not work properly!
+Some older board's versions require and hardware modification, it is mandadory otherwise the system will not work properly!
 Boards starting from  version 2.6 don't require any action for the other controllers all information are available [here](https://github.com/FPV-Combat/Main_board_v2/wiki/HW-modification).
+The firmware can be updated EXCLUSIVELY with board physically connected to the PC, it is not possible to update FW wirelessly using HC-12 transceiver modules!
 <img width="3229" height="40" alt="Note - line " src="https://github.com/user-attachments/assets/7c51614b-9d4c-48ec-96f5-cf5330e793f4" />
 
 
@@ -28,6 +29,22 @@ Boards starting from  version 2.6 don't require any action for the other control
 
 
 ## Flash firmware
+
+### Flash firmware using the GUI (FPV Combat configurator)
+This is the simplest way to update the firmware on your board, it works with the embedded USB port and also when using a Serial adapter (as described later in this page).
+
+1. Download the latest [FPVC GUI](https://github.com/FPV-Combat/FPVC-GUI/releases) available
+2. Download the [latest firmware](https://github.com/FPV-Combat/Main_board_v2/releases) for your FPV Combat's controller
+3. Run the FPVC GUI and navigate to the tab `Firmware updater`
+4. Connect the board (either via USB or serial adapter)
+5. Select the proper serial port (`Port COM x`)
+6. Select the proper file for the specific version of your board
+7. Select the Board's version (the number is printed on the board e.g. 2.4, 2.5...)
+8. Click on `Upload Firmware` and wait for process to complete
+
+<img width="915" height="715" alt="FW update FPVC GUI" src="https://github.com/user-attachments/assets/21fd2b37-44d8-41bc-a53a-418108f7f5bb" />
+
+### Flash firmware manually (for advanced users)
 
 1. Download latest [avrdude](https://github.com/avrdudes/avrdude/releases) release, unzip
 2. Download latest [FPV Combat firmware](https://github.com/FPV-Combat/Main_board_v2/releases) `.hex` file for your board
