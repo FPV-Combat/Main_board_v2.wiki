@@ -17,15 +17,14 @@ Boards starting from  version 2.6 don't require any action for the other control
 The firmware can be updated EXCLUSIVELY with board physically connected to the PC, it is not possible to update FW wirelessly using HC-12 transceiver modules!
 <img width="3229" height="40" alt="Note - line " src="https://github.com/user-attachments/assets/7c51614b-9d4c-48ec-96f5-cf5330e793f4" />
 
-
-## Wiring connection V2.4, V2.5 and MICRO
-![Standard V2 4 - FW update procedure](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/c1a35ccd-15c6-4f26-942e-28a2c4930c17)
-
-
 ## Wiring connection for V2.6
 1. Unplug the "GUNs"
 2. Install [drivers](https://www.wch-ic.com/downloads/CH341SER_ZIP.html) for serial adapter (first time only) 
 3. Connect the board using standard micro USB cable
+
+
+## Wiring connection V2.4, V2.5 and MICRO
+![Standard V2 4 - FW update procedure](https://github.com/FPV-Combat/Main_board_v2/assets/29753593/c1a35ccd-15c6-4f26-942e-28a2c4930c17)
 
 
 ## Flashing the firmware
