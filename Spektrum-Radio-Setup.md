@@ -44,6 +44,8 @@ Function List -> Digital Switch Setup
 
 ## Disable L-Trim trim function
 
+This disables the trim beep and adjustment when clicking the trim button.
+
 System Setup -> Trim Setup
 
 | Channel      | Trim Step  | Trim Type     |
