@@ -42,7 +42,13 @@ Function List -> Digital Switch Setup
 | POS 2:   | -125% | Menu Down / Enter               |
 | POS 3:   | -125% | Fire Guns                       |
 
+## Disable L-Trim trim function
+
+System Setup -> Trim Setup
+
+| Channel      | Trim Step  | Trim Type     |
+| ------------ | ---------- | ------------- |
+| Left Trimer: | 0          | Common Norm.  |
+
 ## Bind Model 
 From here, setup your model as you would normally.
-
-### NOTE: The Trim button still makes trim noise. I have not figured out how to turn the noise off yet but it does not affect operation. 
