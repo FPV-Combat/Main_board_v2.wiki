@@ -121,3 +121,6 @@ Name: Trim UP (short to move up in menue - long to enter menue from zero - long 
 
 ## Tomas
 
+## Spektrum NX / iX
+[Spektrum Radio Setup](Spektrum-Radio-Setup)
+
