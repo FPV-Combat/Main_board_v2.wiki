@@ -20,6 +20,7 @@ Keep reading and discover more!
 - [OSD and Fonts](OSD-and-Fonts)
 - [Game Modes](Game-Modes)
 - [Radio Setup](Radio-Setup)
+- [Spektrum Radio Setup](Spektrum-Radio-Setup)
 - [HC-12 433MHz Network Module](HC12)
 - [LED Strip](LED-Strip)
 - [Community](Community)
