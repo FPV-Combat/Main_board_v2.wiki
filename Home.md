@@ -14,6 +14,7 @@ Keep reading and discover more!
 
 - [Wiring diagrams](Wiring-diagrams)
 - [Flash Firmware](Flash-Firmware)
+- [Factory reset](Factory-reset)
 - [Hardware Modification](HW-modification)
 - [Hardware Overview](Hardware)
 - [Configuration](Configuration)
