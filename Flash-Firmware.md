@@ -17,6 +17,11 @@ Boards starting from  version 2.6 don't require any action for the other control
 The firmware can be updated EXCLUSIVELY with board physically connected to the PC, it is not possible to update FW wirelessly using HC-12 transceiver modules!
 <img width="3229" height="40" alt="Note - line " src="https://github.com/user-attachments/assets/7c51614b-9d4c-48ec-96f5-cf5330e793f4" />
 
+<img width="4000" height="90" alt="Untitled" src="https://github.com/user-attachments/assets/d9b80630-2b1b-4d1b-adc4-bb64cef94657" />
+
+It is highly recommended (and occasionally required) to perform a [factory reset](Factory-reset) after FW upgrade, that will ensure that all settings are reset to their defaults especially in cases when the system behaves strangely.
+<img width="3229" height="40" alt="Note - line " src="https://github.com/user-attachments/assets/7c51614b-9d4c-48ec-96f5-cf5330e793f4" />
+
 ## Wiring connection for V2.6
 1. Unplug the "GUNs"
 2. Install [drivers](https://www.wch-ic.com/downloads/CH341SER_ZIP.html) for serial adapter (first time only) 
